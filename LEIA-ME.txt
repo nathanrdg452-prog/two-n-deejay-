@@ -1,0 +1,8 @@
+SHOW MANAGER two n deejay - app instalavel (PWA)
+
+Para instalar no celular, os arquivos precisam estar em um site HTTPS (nao funciona abrindo o arquivo direto).
+Opcao A (computador): descompacte, abra app.netlify.com/drop e arraste a pasta. Crie conta gratis para o endereco nao expirar.
+Opcao B (celular ou PC): crie um repositorio no GitHub, envie todos os arquivos desta pasta (Add file > Upload files),
+  depois Settings > Pages > Branch main / root > Save. O endereco sera https://SEUUSUARIO.github.io/NOMEDOREPO/
+Abra o endereco no celular: Android = Instalar app; iPhone = Safari > Compartilhar > Adicionar a Tela de Inicio.
+Dados antigos: baixe o backup no app antigo e use "Restaurar backup" no app instalado.
